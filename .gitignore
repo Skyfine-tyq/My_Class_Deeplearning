@@ -1,0 +1,20 @@
+# Python相关（必加）
+__pycache__/  # Python缓存文件
+*.py[cod]     # 编译后的字节码文件
+venv/         # 虚拟环境文件夹（如果你的项目用了虚拟环境）
+.env          # 环境变量文件
+pip-wheel-metadata/
+
+# PyCharm IDE相关（如果用PyCharm开发）
+.idea/        # PyCharm配置文件夹
+*.iml         # PyCharm项目文件
+.DS_Store     # Mac系统的无用文件（Windows也可以加，防止后续跨系统）
+
+# 二进制文件（可选，比如你打包的.exe文件如果太大，可忽略）
+# *.exe        # 注释掉表示不忽略exe，想忽略就去掉#
+dist/         # PyInstaller打包后的文件夹（如果想上传exe，就删掉这行）
+build/        # 打包的临时文件夹
+
+# 日志/缓存文件
+*.log
+*.cache
